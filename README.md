@@ -1,4 +1,4 @@
-## Olá, eu sou o Erick! 👋
+## Oi oi, sou o Erick! 👋
 
 Desenvolvedor Full-Stack com foco no ecossistema **JavaScript/Node.js**, construindo aplicações web, APIs REST, bots e ferramentas de automação. Atualmente também trago minha bagagem de negócios e finanças para resolver problemas reais com código.
 
