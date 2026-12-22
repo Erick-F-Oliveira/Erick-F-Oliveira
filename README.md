@@ -1,10 +1,8 @@
-### Oi oi 👋
-Meu nome é Erick.
+## Olá, eu sou o Erick! 👋
 
-Apredendo js basicamente fazendo bots.
-Outras linguagens eu estou praticando tambem, mas JS é minha queridinha 
+Desenvolvedor Full-Stack com foco no ecossistema **JavaScript/Node.js**, construindo aplicações web, APIs REST, bots e ferramentas de automação. Atualmente também trago minha bagagem de negócios e finanças para resolver problemas reais com código.
 
-
+### 🚀 Tecnologias principais
 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
